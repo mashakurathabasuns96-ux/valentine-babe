@@ -15,14 +15,14 @@
   <section id="page1" class="page active">
     <img src="https://tse1.mm.bing.net/th/id/OIP.JWubCnY8IpiDL22jTwq2wQHaHa?pid=Api&P=0&h=180" class="teddy">
     <h1>I have a question for you…💖</h1>
-    <button onclick="goToPage(2)">Continue 💕</button>
+    <button id="continue1Btn">Continue 💕</button>
   </section>
 
   <!-- PAGE 2 -->
   <section id="page2" class="page">
     <h1>What's your name? 💌</h1>
     <input type="text" id="nameInput" placeholder="Type your name">
-    <button onclick="saveName()">Continue 💖</button>
+    <button id="saveBtn">Continue 💖</button>
   </section>
 
   <!-- PAGE 3 -->
@@ -30,7 +30,7 @@
     <img src="https://tse3.mm.bing.net/th/id/OIP.Bg3Nss5apEwxiwnvy7ke-wAAAA?pid=Api&P=0&h=180" class="teddy">
     <h1 id="questionText"></h1>
     <div class="buttons">
-      <button onclick="yesClicked()">YES 💕</button>
+      <button id="yesBtn">YES 💕</button>
       <button id="noBtn">NO 😜</button>
     </div>
   </section>
@@ -39,39 +39,34 @@
   <section id="page4" class="page">
     <h1>Love you Babu 💖</h1>
     <p>Thank you for being so special❤️</p>
-    <button onclick="goToPage(5)">Open Your Gifts 🎁</button>
+    <button id="openGiftsBtn">Open Your Gifts 🎁</button>
   </section>
 
   <!-- PAGE 5 -->
   <section id="page5" class="page">
     <h1>Special Gifts For You 🎀</h1>
     <div class="gifts">
-      <div class="gift" onclick="openLoveLetter()"> 💌Love Letter</div>
-      <div class="gift" onclick="openPhotos()">📸Photos</div>
-  
-
+      <div id="loveBtn" class="gift">💌 Love Letter</div>
+      <div id="photoBtn" class="gift">📸 Photos</div>
     </div>
   </section>
 
   <!-- Photo Modal -->
-<div id="photoModal" class="modal">
-  <div class="modal-content">
-    <span class="close" onclick="closePhotos()">×</span>
-    <h2> Mine❤️ </h2>
-    <img src="https://i.postimg.cc/nrKWG5D0/Screenshot-2026-02-14-132615.png" alt="Photos" width="300">
+  <div id="photoModal" class="modal">
+    <div class="modal-content">
+      <span id="closePhotoBtn" class="close">×</span>
+      <h2>Mine ❤️</h2>
+      <img src="https://i.postimg.cc/nrKWG5D0/Screenshot-2026-02-14-132615.png" alt="Photos" width="300">
+    </div>
   </div>
-</div>
 
-
-  <!-- LOVE LETTER MODAL -->
+  <!-- Love Letter Modal -->
   <div id="loveModal" class="modal">
     <div class="modal-content">
-      <span class="close" onclick="closeLoveLetter()">×</span>
+      <span id="closeLoveBtn" class="close">×</span>
       <h2>💌 My Love Letter</h2>
       <p>
-       My Love ❤️
-
-
+        My Love ❤️
 
 Even though miles separate us 🌍, my heart feels closer to you every single day 💌. I miss your laughter 😄, your touch 🤗, and the warmth of being near you 🫂, but I carry you with me in every thought 💭, every dream 🌙, and every quiet moment 🕯️.
 
@@ -82,7 +77,7 @@ Love you soo muchh Chinaaa 😘💖
     </div>
   </div>
 
-
-  <script src="js/app.js"></script>
+  <!-- Script -->
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>

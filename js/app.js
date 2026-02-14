@@ -20,16 +20,6 @@ function yesClicked() {
   goToPage(4);
 }
 
-// NO button moves randomly
-document.addEventListener("DOMContentLoaded", () => {
-  const noBtn = document.getElementById("noBtn");
-  noBtn.addEventListener("mouseover", () => {
-    const x = Math.random() * 200 - 100;
-    const y = Math.random() * 200 - 100;
-    noBtn.style.transform = `translate(${x}px, ${y}px)`;
-  });
-});
-
 // Love letter modal
 function openLoveLetter() {
   document.getElementById("loveModal").style.display = "flex";
@@ -45,3 +35,23 @@ function openPhotos() {
 function closePhotos() {
   document.getElementById("photoModal").style.display = "none";
 }
+
+// DOM event listeners
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("continue1Btn").addEventListener("click", () => goToPage(2));
+  document.getElementById("saveBtn").addEventListener("click", saveName);
+  document.getElementById("yesBtn").addEventListener("click", yesClicked);
+  document.getElementById("openGiftsBtn").addEventListener("click", () => goToPage(5));
+  document.getElementById("loveBtn").addEventListener("click", openLoveLetter);
+  document.getElementById("closeLoveBtn").addEventListener("click", closeLoveLetter);
+  document.getElementById("photoBtn").addEventListener("click", openPhotos);
+  document.getElementById("closePhotoBtn").addEventListener("click", closePhotos);
+
+  // NO button moves randomly
+  const noBtn = document.getElementById("noBtn");
+  noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * 200 - 100;
+    const y = Math.random() * 200 - 100;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+  });
+});
